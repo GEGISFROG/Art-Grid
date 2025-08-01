@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Palette</h1>
+    <div class="everyThing">
+    <div style="display: flex; align-items: flex-start;">
+    <table border="1" style="margin-right: 15px;">
+        <tr>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+        </tr>
+        <tr>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+        </tr>
+        <tr>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+        </tr>
+        <tr>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+        </tr>
+        <tr>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+        </tr>
+        <tr>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+        </tr>
+        <tr>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+        </tr>
+        <tr>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+        </tr>
+        <tr>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+        </tr>
+        <tr>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+            <td class="colorBox"></td>
+        </tr>
+    </table>
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+    <button id="changeModDraw" class="mod1"><img src="imgs/draw.png" width="17"></button>
+    <button id="changeModErase" class="mod2"><img src="imgs/eraser.png" width="17"></button>
+    <button class="pastColor R" id="colorPaletRed" style="background-color: red;" data-color="#ff0000"></button>
+    <button class="pastColor O" id="colorPaletOrange" style="background-color: orange;" data-color="#ffa500"></button>
+    <button class="pastColor Y" id="colorPaletYellow" style="background-color: yellow;" data-color="#ffff00"></button>
+    <button class="pastColor G" id="colorPaletGreen" style="background-color: green;" data-color="#008000"></button>
+    <button class="pastColor B" id="colorPaletBlue" style="background-color: blue;" data-color="#0000ff"></button>
+    <button class="pastColor P" id="colorPaletPurple" style="background-color: purple;" data-color="#800080"></button>
+    <button class="pastColor BL" id="colorPaletBlack" style="background-color: black;" data-color="#000000"></button>
+    <button class="pastColor GR" id="colorPaletGray" style="background-color: gray;" data-color="#808080"></button>
+    </div>
+    </div>
+    <div class="underBar">
+    <button class="reset" id="reset">⟳</button>
+    <input type="color" class="chooseColor" id="chooseColor">
+    </div>
+    </div>
+    <style>
+        body {
+            width: 419px;
+            height: 496px;
+            font-family: 'nanumsquare';
+        }
+        h1 {
+            text-align: center;
+            font-size: 40px;
+        }
+        .colorBox {
+            width: 30px;
+            height: 30px;
+            background-color: white;
+        }
+        .reset {
+            width: 40px;
+            height: 40px;
+            font-size: 30px;
+            cursor: pointer;
+            text-align: center;
+            padding: 0;
+        }
+        .chooseColor {
+            width: 369px;
+            height: 47px;
+            padding: 0;
+            border: none;
+        }
+        .pastColor {
+            width: 33px;
+            height: 27px;
+        }
+        .underBar {
+            margin-top: 10px;
+            display: flex;
+            flex-direction: row;
+            align-items: center; 
+            gap: 10px;           
+        }
+        .mod1 {
+            background-color: lightblue;
+            height: 27px;
+        }
+        .mod2 {
+            background-color: lightgrey;
+            height: 27px;
+        }
+        .R {
+            background-color: red;
+        }
+        .O {
+            background-color: orange;
+        }
+        .Y {
+            background-color: yellow;
+        }
+        .G {
+            background-color: green;
+        }
+        .B {
+            background-color: blue;
+        }
+        .P {
+            background-color: purple;
+        }
+        .BL {
+            background-color: black;
+        }
+        .GR {
+            background-color: gray;
+        }
+        td {
+            background-color: white;
+        }
+        .everyThing {
+            margin-left: 3px;
+        }
+  </style>
+    <script src="color.js"></script>
+</body>
+</html>
